@@ -1,0 +1,11 @@
+metric,value
+record_count,160
+field_count,5
+control_records,85
+comparison_records,75
+missing_cells,0
+duplicate_sample_ids,0
+raw_count_min,45
+raw_count_max,4928
+library_size_min,101710
+library_size_max,496988

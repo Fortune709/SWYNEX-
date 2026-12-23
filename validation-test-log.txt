@@ -1,0 +1,17 @@
+SWYNEX BIOINFORMATICS INTERNSHIP — TASK 01
+VALIDATION TEST LOG
+Environment: Python 3.13.5
+Command: python process_data.py
+Command output: PASS: validated 160 rows; wrote working-output.csv
+
+T01 Normal input: PASS
+Observed evidence: validate() accepted 160 rows; working-output.csv has 160 rows and derived column present.
+
+T02 Empty input: PASS
+Observed evidence: Raised ValueError: Input is empty: at least one data row is required.
+
+T03 Negative raw_count: PASS
+Observed evidence: Raised ValueError: raw_count cannot be negative.
+
+Note: These are software validation checks on supplied synthetic practice data.
+They are not biological, clinical, or experimental validation.

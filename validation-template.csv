@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid input; preserve all rows and create normalized_count_per_million.,PASS: accepted 160 rows; output contains 160 rows and derived column.,PASS,Executed process_data.py and process_data.validate(valid); see validation-test-log.txt.
+T02,Empty input,Reject an empty dataset with a clear validation error.,PASS: ValueError raised — Input is empty: at least one data row is required.,PASS,Executed process_data.validate() with an empty DataFrame; see validation-test-log.txt.
+T03,Constraint violation: negative raw_count,Reject a record with a negative raw_count.,PASS: ValueError raised — raw_count cannot be negative.,PASS,Executed process_data.validate() after setting one raw_count to -1; see validation-test-log.txt.
